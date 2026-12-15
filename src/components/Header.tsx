@@ -8,7 +8,7 @@ import { useStore, scrollToShop } from "@/store/StoreContext";
 import { BRANDS } from "@/data/bikes";
 
 const NAV = [
-  { label: "Motorcycles", href: "#shop", hasMenu: true },
+  { label: "Motorcycles", href: "#featured", hasMenu: true },
   { label: "Pre-Owned", href: "#shop" },
   { label: "Promos", href: "#promos" },
   { label: "Services", href: "#services" },

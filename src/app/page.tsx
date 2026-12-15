@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { MessageCircle } from "lucide-react";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import FeaturedCarousel from "@/components/FeaturedCarousel";
 import Catalog from "@/components/Catalog";
 import Promos from "@/components/Promos";
 import Why from "@/components/Why";
@@ -22,6 +23,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <FeaturedCarousel />
         <Catalog />
         <Promos />
         <Why />

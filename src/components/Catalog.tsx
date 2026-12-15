@@ -82,7 +82,7 @@ export default function Catalog() {
       <p className="pointer-events-none absolute -right-4 top-8 font-display text-[9rem] font-bold uppercase leading-none text-black/[0.04] select-none hidden lg:block">Shop</p>
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
         <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true, margin: "-80px" }}>
-          <SectionHead dark kicker="Featured Motorcycles" title="Latest bikes," accent="ready to ride" sub="Check the latest motorcycles in our store — transparent SRP, downpayment and monthly terms on every unit. Visit any of our 800+ branches or reserve online." />
+          <SectionHead dark kicker="Browse All Motorcycles" title="List of" accent="Motorcycles" sub="Check the latest motorcycles in our store — transparent SRP, downpayment and monthly terms on every unit. Visit any of our 800+ branches or reserve online." />
         </motion.div>
 
         {/* Filter bar */}
